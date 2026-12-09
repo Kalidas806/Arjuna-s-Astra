@@ -1,3 +1,13 @@
+## 👥 Team Project
+College project built collaboratively by a team of 4. Original repo: [adilsr-sec/Arjuna-s-Astra](https://github.com/adilsr-sec/Arjuna-s-Astra)
+
+### What this project covers
+- Hides AES-encrypted audio messages inside images using spectrogram steganography (ARSS)
+- Combines encryption and steganography, so the message is both hidden and unreadable without the key
+
+### Security concepts demonstrated
+Symmetric encryption (AES), steganography, and covert communication.
+
 # Arjuna's Astra
 
 A **military-grade secure communications web application** that hides AES-encrypted audio messages inside images using advanced spectrogram steganography via **ARSS (Audio Steganography using Spectrograms)**.
